@@ -1,5 +1,4 @@
 
-
 // select all the elements
 const noteText = document.querySelector("#noteText");
 const addBtn = document.querySelector("#addBtn");
@@ -19,7 +18,7 @@ function showNotes() {
     
     div.innerHTML = `
     <p>${note}</p>
-    <button class="delete" onclick="deleteNote(${index})">delete</button>
+    <button class="delete" onclick="deleteNote(${index})"><i class="fa-solid fa-xmark"></i></button>
   
     `;
     notesContainer.appendChild(div)
