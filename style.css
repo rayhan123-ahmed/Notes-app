@@ -9,22 +9,22 @@ body {
   min-height: 100vh;
   font-family: Arial, sans-serif;
 }
-.container{
-    background: #ffffff;
-    padding: 15px;
-    text-align: center;
-    border-radius: 10px;
+.container {
+  background: #ffffff;
+  padding: 15px;
+  text-align: center;
+  border-radius: 10px;
 }
-h1{
-    font-size: 18px;
-    color: #595f67;
+h1 {
+  font-size: 18px;
+  color: #595f67;
 }
 .note-input {
-    background: #e6f1f2;
-    display: flex;
-    flex-direction: column;
-    padding: 15px;
-    border-radius: 10px;
+  background: #e6f1f2;
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  border-radius: 10px;
 }
 textarea#noteText {
   width: 100%;
@@ -32,60 +32,60 @@ textarea#noteText {
   padding: 15px;
   border: 1px solid #ccd6dd;
   border-radius: 8px;
-  resize: none; 
+  resize: none;
   font-size: 16px;
   outline: none;
   transition: border-color 0.3s ease;
-  box-sizing: border-box; 
+  box-sizing: border-box;
 }
 
 textarea#noteText:focus {
-  border-color: #006677; 
+  border-color: #006677;
 }
 #addBtn {
-    background: #115e72;
-    color: #ffffff;
-    border: none;
-    padding: 8px 15px;
-    font-size: 12px;
-    border-radius: 4px;
-    margin-top: 10px;
-    font-weight: 500;
-    transition: all 0.2s;
+  background: #115e72;
+  color: #ffffff;
+  border: none;
+  padding: 8px 15px;
+  font-size: 12px;
+  border-radius: 4px;
+  margin-top: 10px;
+  font-weight: 500;
+  transition: all 0.2s;
 }
-#addBtn:hover{
+#addBtn:hover {
   background: #1c8ca6;
 }
-#notesContainer{
-    color: #3f4241;
-    font-size: 10px;
+#notesContainer {
+  color: #3f4241;
+  font-size: 10px;
 
-    margin-top: 15px;
+  margin-top: 15px;
 }
-.delete{
+.delete {
   display: flex;
   align-items: center;
   justify-content: center;
   background: transparent;
   color: #c7c5c6;
   border: none;
-   cursor: pointer;
+  cursor: pointer;
 }
 .delete:hover {
   color: darkred;
   transform: scale(1.2);
 }
 .note {
-      background: #e4edef;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-top: 10px;
-    padding: 10px 20px;
-    gap: 10px;
-        border-radius: 5px;
+  background: #e4edef;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  padding: 10px 20px;
+  gap: 10px;
+  border-radius: 5px;
 }
-p{
+p {
   color: #6c6e6e;
   margin: 0;
   font-size: 14px;
